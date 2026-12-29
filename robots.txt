@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /saison-35148cd7/
